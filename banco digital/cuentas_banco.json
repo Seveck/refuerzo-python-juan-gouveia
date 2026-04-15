@@ -1,0 +1,46 @@
+{
+    "1001": {
+        "nombre": "juan manuel gouveia ortiz",
+        "pin": "7777",
+        "saldo": 50000.0,
+        "historial": [
+            {
+                "tipo": "deposito",
+                "monto": 100000.0,
+                "fecha": "2026-04-15 12:34",
+                "saldo": 100000.0
+            },
+            {
+                "tipo": "transferencia enviada",
+                "monto": 50000.0,
+                "fecha": "2026-04-15 12:35",
+                "saldo": 50000.0
+            }
+        ]
+    },
+    "1002": {
+        "nombre": "emily gabriela sarmiento rincon",
+        "pin": "1209",
+        "saldo": 0.0,
+        "historial": [
+            {
+                "tipo": "transferencia recibida",
+                "monto": 50000.0,
+                "fecha": "2026-04-15 12:35",
+                "saldo": 50000.0
+            },
+            {
+                "tipo": "retiro",
+                "monto": 50000.0,
+                "fecha": "2026-04-15 12:36",
+                "saldo": 0.0
+            }
+        ]
+    },
+    "1003": {
+        "nombre": "angie maria gouveia ortiz",
+        "pin": "1234",
+        "saldo": 0,
+        "historial": []
+    }
+}

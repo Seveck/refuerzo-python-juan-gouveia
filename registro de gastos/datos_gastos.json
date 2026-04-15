@@ -1,0 +1,17 @@
+[
+    {
+        "descripcion": "sali a comer",
+        "categoria": "comida",
+        "monto": 50000.0
+    },
+    {
+        "descripcion": "Compre repuesto del carro",
+        "categoria": "transporte",
+        "monto": 100000.0
+    },
+    {
+        "descripcion": "sali con mi amiga a comer",
+        "categoria": "comida",
+        "monto": 70000.0
+    }
+]
